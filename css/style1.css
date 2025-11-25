@@ -1,0 +1,57 @@
+*,
+::after,
+::before {
+    margin: 0 auto;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: #321A4A;
+    color: #fff;
+    width: 1920px;
+}
+
+.text1 {
+    margin-top: 50px;
+    font-size: 36px;
+    font-weight: 400;
+    color: #fff;
+}
+
+.text2 {
+    margin-top: 50px;
+    font-size: 36px;
+    font-weight: 400;
+    color: #fff;
+}
+
+.table_first {
+    width: 1200px;
+    height: 770px;
+    border-radius: 60px;
+    border: 1px solid #fff;
+    text-align: center;
+    margin-top: 80px;
+}
+
+.text2 {
+    text-align: left;
+    margin-bottom: 40px;
+}
+
+.table-two {
+    width: 800px;
+}
+
+table, th, td {
+    border-collapse: collapse;
+    border: 1px solid #fff;
+}
+
+th, td {
+    padding: 20px 50px 20px 60px;
+    font-size: 24px;
+    font-weight: 400;
+}
